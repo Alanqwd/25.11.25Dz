@@ -1,4 +1,5 @@
-﻿using System.Security.Cryptography.X509Certificates;
+﻿using System.Diagnostics;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Windows;
 using System.Windows.Controls;
@@ -21,7 +22,14 @@ namespace _25._11._25Dz
         {
             InitializeComponent();
         }
-
+        
+       
+       private void ZADANIEtwo(object sender, RoutedEventArgs e)
+        {
+          zadanie zadanie = new zadanie();
+            zadanie.Owner = this;
+            zadanie.Show();
+        }
 
         private void Start(object sender, RoutedEventArgs e)
         {
@@ -57,14 +65,17 @@ namespace _25._11._25Dz
 
         private void Update(TextBlock textBlock, ThreadPriority priority)
         {
+     
             for (int i = 1; i <= 100; i++)
             {
                 Thread.Sleep(100);
                 Dispatcher.Invoke(() =>
                 {
                     StatusText.Text = $"Поток {Thread.CurrentThread.ManagedThreadId} [{priority}]: {i}";
-                });
+                });  
             }
+            Dispatcher.Invoke(() => StatusText.Text = "Задача с высоким приоритетом завершена");
+  
         }
 
 
@@ -81,7 +92,7 @@ namespace _25._11._25Dz
             });
             thread.IsBackground = true;
             thread.Start();
-            StatusText.Text = "Ошибка";
+            StatusText.Text = "Ошибка,нельзя обновить UI без Dispatcher ";
         }
     }
 }

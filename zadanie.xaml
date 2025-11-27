@@ -1,0 +1,36 @@
+﻿<Window x:Class="_25._11._25Dz.zadanie"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_25._11._25Dz"
+        mc:Ignorable="d"
+        Title="TWOzadanie" Height="400" Width="500">
+    <Grid>
+
+           <StackPanel  VerticalAlignment="Center">
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10" HorizontalAlignment="Center">
+            <TextBlock Text="Lowest: " FontWeight="Bold"/>
+            <TextBlock x:Name="LowestTextBlock" Text="0" Width="50"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10" HorizontalAlignment="Center">
+            <TextBlock Text="Normal: " FontWeight="Bold"/>
+            <TextBlock x:Name="NormalTextBlock" Text="0" Width="50"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10" HorizontalAlignment="Center">
+            <TextBlock Text="Highest: " FontWeight="Bold"/>
+            <TextBlock x:Name="HighestTextBlock" Text="0" Width="50"/>
+        </StackPanel>
+        <Button Content="Start" Width="100" HorizontalAlignment="Center" Click="StartB"/>
+         
+
+
+        </StackPanel>
+
+        
+    </Grid>
+ 
+
+
+
+</Window>
